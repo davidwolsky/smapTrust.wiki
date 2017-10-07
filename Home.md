@@ -4,4 +4,4 @@ Welcome to the smapTrust wiki! This is a space mapping code based on the 2006 MT
 
 # Contents
 * About space mapping
-* Git stuff
+* [Git stuff](https://github.com/davidwolsky/smapTrust/wiki/Git-stuff)
